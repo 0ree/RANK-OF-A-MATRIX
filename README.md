@@ -18,7 +18,7 @@ A = np.array([[1, 2, 3], [3, 6, 9]])
 
 rank = np.linalg.matrix_rank(A)
 print(rank)
-## Program:
+## Program: 
 <img width="1282" height="692" alt="image" src="https://github.com/user-attachments/assets/a159103a-bd50-4ba5-9e68-84d1b8097fb5" />
 
 ## Output:
